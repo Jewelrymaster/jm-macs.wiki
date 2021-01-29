@@ -1,0 +1,1 @@
+an astounding range of [bangles](https://www.kalyanjewellers.net/Jewellery/Bangles/) made of gold, silver, and those embellished with precious stones like diamonds and rubies. Check out the sizes and designs and pick your favorite one!
